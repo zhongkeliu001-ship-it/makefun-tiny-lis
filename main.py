@@ -1,3 +1,4 @@
+# bisect keeps the smallest possible tails of increasing runs
 import os,bisect as b
 f=os.listdir('/input')[0]
 i=map(int,open('/input/'+f).read().split())
